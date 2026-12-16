@@ -290,9 +290,7 @@ Documentation:
 From the blog:
 
 - **Even a jailbroken LLM can't exceed its database permissions**: https://surrealdb.com/blog/even-a-jailbroken-llm-cant-exceed-its-database-permissions-heres-how
-- **How do you enforce permissions in AI agent memory?**: {{BLOG_URL_PERMISSIONED_AGENT_MEMORY}}
 - **Why does my vector search return nothing when I add a filter?**: https://surrealdb.com/blog/why-does-my-vector-search-return-nothing-when-i-add-a-filter-2
 - **One query, not two stores: how vector and graph make agents more accurate**: https://surrealdb.com/blog/one-query-not-two-stores-how-vector-graph-in-surrealdb-makes-agents-more-accurate
 - **Graph RAG does not need a graph database**: https://surrealdb.com/blog/graph-rag-does-not-need-a-graph-database-it-needs-a-database-that-does-everything
 - **Multi-hop graph traversal inside SurrealDB**: https://surrealdb.com/blog/multi-hop-graph-traversal-inside-surrealdb
-
