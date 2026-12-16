@@ -7,9 +7,16 @@
 
 # Surreal Start: Welcome
 
-Welcome to SurrealDB! Most AI agents need three things from a database: find what is relevant by meaning, follow how things are connected, and never show anyone what they are not allowed to see. Usually that means a vector store, a graph database and an authorization layer, glued together in application code. In SurrealDB they are one database and one query language, so they work together in a single query.
+Welcome to SurrealDB! Whatever you are building - an app backend, a product catalogue, a search feature, a recommendation engine or an AI agent - three questions come up sooner or later: which records are relevant to this request, how are they connected, and who is allowed to see them. Usually each one needs its own system: a search engine or vector store, a graph database, and access checks in application code. In SurrealDB they are one database and one query language, so a single query can answer all three.
 
-This guide shows all three in about five minutes. You will give a small company's AI assistant a shared memory, search it by meaning, walk the graph of who wrote what and who belongs to which team, and then add one rule so that each person's assistant recalls only what that person may see.
+This guide shows all three in about five minutes, with one small example: a company's AI assistant that keeps shared notes. You will search the notes by meaning, walk the graph of who wrote what and who belongs to which team, and add one rule so that each person sees only what they are allowed to see. Replace the notes with products, documents, support tickets or posts, and the same queries still work.
+
+**Prefer to focus on one topic?** Four more guides each go deeper into one area. You can open them at any time from your instance's dashboard, under **Guides**:
+
+- **Surreal Start: Fundamentals**: records, schemas, indexes and transactions, the everyday basics.
+- **Surreal Start: Graph**: a small social graph, with recursive queries, recommendations and shortest paths.
+- **Surreal Start: Auth**: a backend with sign-up, sign-in and row-level permissions.
+- **Surreal Start: AI**: a full memory for an AI agent, with hybrid search and an HTTP endpoint.
 
 **How to read this guide.** Each step explains one idea and then gives you a live query block. Press **Run Query** and look at the result before you continue. The steps build on each other, so run them in order. You can change any query and run it again.
 
