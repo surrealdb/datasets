@@ -364,11 +364,36 @@ const datasets: Dataset[] = [
 	},
 ];
 
-// One per starting interest. Studio refers to a notebook by its id, so ids must
-// stay stable; labels and descriptions are free to change. Each notebook keeps
+// A short welcome tour, then one per starting interest. Studio refers to a
+// notebook by its id, so ids must stay stable; labels and descriptions are free
+// to change. Each notebook keeps
 // one revision per release line under `versions`, and its top-level `path`
 // stays on the 3.0 revision for the Studio releases that read only that.
 const notebooks: Notebook[] = [
+	{
+		id: "surreal-start-welcome",
+		label: "Surreal Start: Welcome",
+		description:
+			"A short first tour of SurrealDB for new accounts: a team's AI assistant recalls shared memories by meaning, follows the graph of who wrote what, and sees only what its user may see, all in one query.",
+		author: "SurrealDB Team",
+		hidden: false,
+		minimumVersion: "3.0",
+		path: "notebooks/surreal-start-welcome/surreal-start-welcome.md",
+		versions: [
+			{
+				id: "v3",
+				hidden: false,
+				minimumVersion: "3.0",
+				path: "notebooks/surreal-start-welcome/surreal-start-welcome.md",
+			},
+			{
+				id: "v4",
+				hidden: false,
+				minimumVersion: "4.0",
+				path: "notebooks/surreal-start-welcome/surreal-start-welcome-v4.md",
+			},
+		],
+	},
 	{
 		id: "surreal-start-fundamentals",
 		label: "Surreal Start: Fundamentals",
